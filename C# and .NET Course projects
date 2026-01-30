@@ -1,0 +1,60 @@
+# Portfolio-Assignment
+
+Title:
+C# and .NET Projects – Cristopher Blanco
+
+About This Repository
+This repository contains projects I built while learning C# and the .NET Framework. These projects demonstrate my understanding of ASP.NET MVC, Entity Framework, and database-driven web applications.
+
+Skills Used
+
+C#
+
+.NET Framework
+
+ASP.NET MVC
+
+Entity Framework
+
+SQL Server
+
+LINQ
+
+Razor Views
+
+Visual Studio
+
+Main Project – Insurance Quote Application
+This is a web application that calculates car insurance quotes based on user information.
+
+The application uses:
+
+User input forms
+
+MVC architecture
+
+Database storage with Entity Framework
+
+Business logic to calculate insurance pricing
+
+Features
+
+Collects user details (age, car year, make, model, DUI history, speeding tickets)
+
+Stores data in a database
+
+Calculates insurance quote based on rules
+
+Displays the result to the user
+
+What I Learned
+
+How the MVC pattern works
+
+How to connect applications to a database
+
+How to use Entity Framework
+
+How to pass data between controllers and views
+
+How real-world web applications are structured
